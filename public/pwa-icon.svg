@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Deep Talk Cards icon">
+  <rect width="512" height="512" rx="112" fill="#111111"/>
+  <rect x="138" y="92" width="236" height="328" rx="34" fill="#241820" stroke="#F4B860" stroke-width="16"/>
+  <rect x="168" y="132" width="176" height="248" rx="26" fill="#171519" stroke="#E95F7D" stroke-width="8"/>
+  <path d="M256 302c-47-34-78-65-78-104 0-27 21-49 48-49 14 0 25 6 30 16 5-10 16-16 30-16 27 0 48 22 48 49 0 39-31 70-78 104Z" fill="#F4B860"/>
+  <circle cx="204" cy="342" r="10" fill="#7DD3C7"/>
+  <circle cx="256" cy="342" r="10" fill="#7DD3C7"/>
+  <circle cx="308" cy="342" r="10" fill="#7DD3C7"/>
+</svg>
